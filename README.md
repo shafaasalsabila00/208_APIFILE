@@ -14,7 +14,8 @@
 
 
 ### 4. Menambahkan Komik
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/258d8b3d-9257-4422-bb73-ebff0ed99827" />
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/62f77141-d1fd-4a3e-b7d1-6579e8a7d455" />
+
 
 
 ### 5. Mengubah Komik
