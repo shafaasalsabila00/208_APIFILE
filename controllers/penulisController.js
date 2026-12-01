@@ -49,10 +49,11 @@ async function login(req, res) {
     if (!penulis) {
       return res.status(401).json({ message: "Email atau password salah." });
     }
-    const isMatch = await bcrypt.compare(password, penulis.password);
-    if (!isMatch) {
+    const validPassword = await bcrypt.compare(password, penulis.password);
+    if (!validPassword) {
       return res.status(401).json({ message: "Email atau password salah." });
     }
+    
     const token = jwt.sign(
       { id: penulis.id, email: penulis.email },
       process.env.JWT_SECRET,
